@@ -3,10 +3,10 @@
   "health": "HEALTHY",
   "version": "1.0.0",
   "lastScan": {
-    "scheduledAt": 1796544900000,
-    "executedAt": 1796544993627,
-    "jitterSeconds": 93.6,
-    "durationMs": 78451,
+    "scheduledAt": 1796577300000,
+    "executedAt": 1796577889270,
+    "jitterSeconds": 589.3,
+    "durationMs": 56983,
     "status": "OK",
     "universeSize": 100,
     "universeSource": "binance-futures-mirror",
@@ -15,93 +15,86 @@
     "symbolsValid": 100,
     "dataFailures": 0,
     "failedSymbols": [],
-    "candidates": 1,
+    "candidates": 0,
     "signalsGenerated": 0,
     "rejects": {
-      "HTF conflict (4H+1H oppose)": 85,
-      "ADX 13.8 < min and not emerging": 2,
-      "RSI 63.5 outside [26,55]": 1,
-      "RSI 59.0 outside [26,55]": 1,
-      "HTF not aligned (4H=neutral,1H=neutral)": 10,
-      "RSI 59.7 outside [26,55]": 1,
-      "relVol 0.94 < min": 1,
-      "volatility out of band (4.672%)": 1,
-      "RSI 58.3 outside [26,55]": 1,
-      "RSI 64.0 outside [26,55]": 1,
-      "volatility out of band (7.896%)": 1,
-      "RSI 56.4 outside [26,55]": 1,
-      "volatility out of band (5.637%)": 1,
+      "HTF conflict (4H+1H oppose)": 72,
+      "RSI 62.6 outside [26,55]": 1,
+      "RSI 61.2 outside [26,55]": 1,
+      "HTF not aligned (4H=neutral,1H=neutral)": 4,
+      "RSI 62.7 outside [26,55]": 1,
+      "volatility out of band (5.060%)": 1,
+      "RSI 60.7 outside [26,55]": 1,
+      "HTF not aligned (4H=strong_bearish,1H=neutral)": 3,
+      "relVol 0.27 < min": 1,
+      "volatility out of band (6.005%)": 1,
+      "relVol 0.57 < min": 2,
+      "RSI 67.3 outside [26,55]": 1,
       "RSI 59.8 outside [26,55]": 1,
-      "RSI 40.6 outside [45,74]": 1,
-      "volatility out of band (3.446%)": 1,
-      "ADX 12.3 < min and not emerging": 1,
-      "RSI 61.6 outside [26,55]": 1,
-      "no liquidity sweep in window": 5,
-      "HTF not aligned (4H=neutral,1H=strong_bullish)": 2,
-      "ADX 14.5 < min and not emerging": 1,
-      "ADX 12.7 < min and not emerging": 1,
-      "risk model rejected: stop too wide (5.64x ATR)": 1,
-      "RSI 62.9 outside [26,55]": 1,
-      "ADX 13.7 < min and not emerging": 1,
+      "HTF not aligned (4H=strong_bearish,1H=bullish)": 28,
+      "relVol 0.55 < min": 2,
+      "volatility out of band (6.839%)": 1,
+      "relVol 0.77 < min": 1,
+      "volatility out of band (3.161%)": 1,
+      "relVol 0.44 < min": 1,
+      "RSI 62.1 outside [26,55]": 2,
+      "RSI 56.0 outside [26,55]": 1,
+      "relVol 0.43 < min": 2,
+      "RSI 56.5 outside [26,55]": 1,
+      "RSI 56.9 outside [26,55]": 1,
+      "ADX 11.7 < min and not emerging": 1,
       "HTF not aligned (4H=strong_bullish,1H=neutral)": 1,
-      "RSI 61.7 outside [26,55]": 1,
-      "ADX 12.0 < min and not emerging": 1,
-      "volatility out of band (3.957%)": 1,
-      "RSI 65.4 outside [26,55]": 1,
-      "ADX 13.6 < min and not emerging": 1,
-      "no CHoCH/BOS after sweep": 4,
-      "HTF not aligned (4H=strong_bearish,1H=neutral)": 2,
-      "ADX 14.9 < min and not emerging": 2,
-      "RSI 74.3 outside [26,55]": 1,
-      "ADX 11.8 < min and not emerging": 2,
-      "relVol 0.99 < min": 2,
-      "RSI 64.4 outside [26,55]": 1,
-      "relVol 1.05 < min": 1,
-      "RSI 73.4 outside [26,55]": 1,
-      "ADX 12.5 < min and not emerging": 1,
-      "volatility out of band (3.085%)": 1,
-      "ADX 10.1 < min and not emerging": 1,
-      "RSI 78.6 outside [26,55]": 1,
-      "ADX 12.9 < min and not emerging": 1,
-      "ADX 11.3 < min and not emerging": 1,
-      "ADX 8.7 < min and not emerging": 1,
-      "ADX 11.4 < min and not emerging": 2,
-      "RSI 71.0 outside [26,55]": 1,
-      "HTF not aligned (4H=strong_bearish,1H=bullish)": 8,
-      "volatility out of band (3.657%)": 1,
-      "RSI 59.2 outside [26,55]": 1,
-      "HTF not aligned (4H=bearish,1H=bullish)": 2,
-      "RSI 71.5 outside [26,55]": 1,
-      "RSI 58.2 outside [26,55]": 1,
-      "RSI 60.3 outside [26,55]": 1,
-      "ADX 10.4 < min and not emerging": 2,
-      "RSI 57.0 outside [26,55]": 1,
-      "ADX 12.6 < min and not emerging": 1,
-      "relVol 0.79 < min": 1,
-      "ADX 11.9 < min and not emerging": 1,
-      "ADX 13.0 < min and not emerging": 1,
-      "RSI 63.4 outside [26,55]": 1,
-      "RSI 35.9 outside [45,74]": 1,
+      "RSI 57.6 outside [26,55]": 2,
+      "relVol 0.78 < min": 1,
+      "RSI 61.4 outside [26,55]": 1,
+      "relVol 1.08 < min": 1,
+      "RSI 57.1 outside [26,55]": 1,
+      "relVol 0.45 < min": 1,
+      "RSI 61.1 outside [26,55]": 1,
+      "relVol 0.51 < min": 2,
       "relVol 0.98 < min": 1,
-      "volatility out of band (3.312%)": 1,
-      "ADX 11.2 < min and not emerging": 1,
-      "RSI 58.1 outside [26,55]": 1,
-      "RSI 69.2 outside [26,55]": 1,
+      "relVol 0.66 < min": 2,
+      "RSI 78.7 outside [26,55]": 1,
+      "ADX 10.0 < min and not emerging": 1,
+      "volatility out of band (5.837%)": 1,
+      "RSI 58.9 outside [26,55]": 2,
+      "volatility out of band (4.133%)": 1,
+      "HTF not aligned (4H=neutral,1H=strong_bullish)": 3,
+      "relVol 0.49 < min": 2,
+      "HTF not aligned (4H=neutral,1H=bullish)": 4,
+      "relVol 1.11 < min": 1,
+      "relVol 0.52 < min": 1,
+      "relVol 0.54 < min": 1,
+      "volatility out of band (3.195%)": 1,
+      "HTF not aligned (4H=bearish,1H=bullish)": 2,
+      "relVol 0.82 < min": 1,
+      "RSI 55.9 outside [26,55]": 2,
       "relVol 0.74 < min": 1,
-      "RSI 64.6 outside [26,55]": 1,
-      "4H regime RANGING": 1,
-      "ADX 12.1 < min and not emerging": 1,
-      "volatility out of band (0.020%)": 1,
-      "relVol 1.07 < min": 1,
-      "RSI 72.8 outside [26,55]": 1,
-      "RSI 57.4 outside [26,55]": 1,
-      "RSI 56.8 outside [26,55]": 1,
-      "RSI 64.8 outside [26,55]": 1,
-      "ADX 14.1 < min and not emerging": 1,
-      "RSI 58.5 outside [26,55]": 1,
-      "volatility out of band (3.132%)": 1,
-      "relVol 0.48 < min": 1,
-      "RSI 56.5 outside [26,55]": 1
+      "relVol 0.22 < min": 1,
+      "4H regime RANGING": 2,
+      "relVol 0.50 < min": 1,
+      "relVol 0.76 < min": 1,
+      "RSI 55.3 outside [26,55]": 1,
+      "relVol 0.34 < min": 1,
+      "relVol 0.65 < min": 1,
+      "RSI 63.3 outside [26,55]": 1,
+      "RSI 55.6 outside [26,55]": 1,
+      "HTF not aligned (4H=strong_bearish,1H=strong_bullish)": 2,
+      "relVol 0.75 < min": 1,
+      "RSI 62.8 outside [26,55]": 1,
+      "volatility out of band (0.032%)": 1,
+      "relVol 0.93 < min": 1,
+      "RSI 60.0 outside [26,55]": 2,
+      "relVol 0.59 < min": 1,
+      "RSI 65.2 outside [26,55]": 1,
+      "HTF not aligned (4H=bearish,1H=strong_bullish)": 2,
+      "relVol 1.00 < min": 1,
+      "RSI 62.3 outside [26,55]": 1,
+      "relVol 0.56 < min": 1,
+      "RSI 55.0 outside [26,55]": 1,
+      "relVol 0.99 < min": 1,
+      "relVol 0.68 < min": 1,
+      "RSI 58.3 outside [26,55]": 1
     },
     "apiStats": {
       "requests": 306,
@@ -115,439 +108,14 @@
     "apiHealth": "DEGRADED",
     "dataFreshness": {
       "label": "LIVE",
-      "newestCandleCloseMs": 1796544899999,
-      "ageSeconds": 93.6
+      "newestCandleCloseMs": 1796577299999,
+      "ageSeconds": 589.3
     },
     "activeSignals": 0
   },
-  "lastSuccessfulScan": 1796544993627,
-  "nextExpectedScanAt": 1796545800000,
+  "lastSuccessfulScan": 1796577889270,
+  "nextExpectedScanAt": 1796578200000,
   "logs": [
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.270%)"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.37 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.21 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: ADX 13.4 < min and not emerging"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 1.02 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: RSI 55.2 outside [26,55]"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.280%)"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: RSI 59.4 outside [26,55]"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.39 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.32 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.243%)"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: RSI 63.6 outside [26,55]"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.54 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: RSI 55.9 outside [26,55]"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: RSI 56.7 outside [26,55]"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.259%)"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.47 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.72 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.41 < min"
-    },
-    {
-      "ts": 1796496283356,
-      "level": "info",
-      "msg": "no qualifying setups this scan -- zero signals generated"
-    },
-    {
-      "ts": 1796517462541,
-      "level": "info",
-      "msg": "scan start v1.0.0 scheduled=1796517000000 actual=1796517462536 (jitter 462.5s)"
-    },
-    {
-      "ts": 1796517473563,
-      "level": "info",
-      "msg": "universe: 100 symbols selected from 518 USDT perp candidates (binance-futures-mirror)"
-    },
-    {
-      "ts": 1796517483529,
-      "level": "info",
-      "msg": "klines collected for 20/100 symbols"
-    },
-    {
-      "ts": 1796517494380,
-      "level": "info",
-      "msg": "klines collected for 40/100 symbols"
-    },
-    {
-      "ts": 1796517504608,
-      "level": "info",
-      "msg": "klines collected for 60/100 symbols"
-    },
-    {
-      "ts": 1796517516370,
-      "level": "info",
-      "msg": "klines collected for 80/100 symbols"
-    },
-    {
-      "ts": 1796517527837,
-      "level": "info",
-      "msg": "klines collected for 100/100 symbols"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 91x: HTF conflict (4H+1H oppose)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 8x: HTF not aligned (4H=neutral,1H=neutral)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 4x: ADX 13.4 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 4x: ADX 12.9 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 4x: ADX 14.7 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 3x: ADX 13.2 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 3x: no CHoCH/BOS after sweep"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: ADX 13.7 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: HTF not aligned (4H=neutral,1H=strong_bullish)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: ADX 12.2 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: relVol 0.74 < min"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: ADX 13.1 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: RSI 62.1 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: ADX 13.5 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: RSI 64.5 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: HTF not aligned (4H=strong_bearish,1H=bullish)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 2x: HTF not aligned (4H=bearish,1H=bullish)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 13.0 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 12.3 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (10.331%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 57.1 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.861%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (6.047%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 59.1 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.849%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.66 < min"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 13.8 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.978%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 11.3 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 13.3 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 14.8 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.403%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.866%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 55.0 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 57.6 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (4.543%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 14.5 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 75.6 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 65.0 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.70 < min"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.72 < min"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: relVol 0.83 < min"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 91.1 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 9.9 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 60.6 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 59.5 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 63.9 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 77.8 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: volatility out of band (3.053%)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: relVol 1.07 < min"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 14.4 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 65.2 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: ADX 10.9 < min and not emerging"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 59.3 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: risk model rejected: stop too wide (5.56x ATR)"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 68.5 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 60.7 outside [26,55]"
-    },
-    {
-      "ts": 1796517528584,
-      "level": "info",
-      "msg": "rejected 1x: RSI 63.5 outside [26,55]"
-    },
     {
       "ts": 1796517528584,
       "level": "info",
@@ -1120,6 +688,431 @@
     },
     {
       "ts": 1796545072078,
+      "level": "info",
+      "msg": "no qualifying setups this scan -- zero signals generated"
+    },
+    {
+      "ts": 1796577889272,
+      "level": "info",
+      "msg": "scan start v1.0.0 scheduled=1796577300000 actual=1796577889270 (jitter 589.3s)"
+    },
+    {
+      "ts": 1796577899823,
+      "level": "info",
+      "msg": "universe: 100 symbols selected from 518 USDT perp candidates (binance-futures-mirror)"
+    },
+    {
+      "ts": 1796577909261,
+      "level": "info",
+      "msg": "klines collected for 20/100 symbols"
+    },
+    {
+      "ts": 1796577917978,
+      "level": "info",
+      "msg": "klines collected for 40/100 symbols"
+    },
+    {
+      "ts": 1796577927214,
+      "level": "info",
+      "msg": "klines collected for 60/100 symbols"
+    },
+    {
+      "ts": 1796577936432,
+      "level": "info",
+      "msg": "klines collected for 80/100 symbols"
+    },
+    {
+      "ts": 1796577945778,
+      "level": "info",
+      "msg": "klines collected for 100/100 symbols"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 72x: HTF conflict (4H+1H oppose)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 28x: HTF not aligned (4H=strong_bearish,1H=bullish)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 4x: HTF not aligned (4H=neutral,1H=neutral)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 4x: HTF not aligned (4H=neutral,1H=bullish)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 3x: HTF not aligned (4H=strong_bearish,1H=neutral)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 3x: HTF not aligned (4H=neutral,1H=strong_bullish)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: relVol 0.57 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: relVol 0.55 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: RSI 62.1 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: relVol 0.43 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: RSI 57.6 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: relVol 0.51 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: relVol 0.66 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: RSI 58.9 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: relVol 0.49 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: HTF not aligned (4H=bearish,1H=bullish)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: RSI 55.9 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: 4H regime RANGING"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: HTF not aligned (4H=strong_bearish,1H=strong_bullish)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: RSI 60.0 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 2x: HTF not aligned (4H=bearish,1H=strong_bullish)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 62.6 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 61.2 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 62.7 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (5.060%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 60.7 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.27 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (6.005%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 67.3 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 59.8 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (6.839%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.77 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (3.161%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.44 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 56.0 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 56.5 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 56.9 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: ADX 11.7 < min and not emerging"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: HTF not aligned (4H=strong_bullish,1H=neutral)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.78 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 61.4 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 1.08 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 57.1 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.45 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 61.1 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.98 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 78.7 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: ADX 10.0 < min and not emerging"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (5.837%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (4.133%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 1.11 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.52 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.54 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (3.195%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.82 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.74 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.22 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.50 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.76 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 55.3 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.34 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.65 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 63.3 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 55.6 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.75 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 62.8 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: volatility out of band (0.032%)"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.93 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.59 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 65.2 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 1.00 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 62.3 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.56 < min"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: RSI 55.0 outside [26,55]"
+    },
+    {
+      "ts": 1796577946253,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.99 < min"
+    },
+    {
+      "ts": 1796577946254,
+      "level": "info",
+      "msg": "rejected 1x: relVol 0.68 < min"
+    },
+    {
+      "ts": 1796577946254,
+      "level": "info",
+      "msg": "rejected 1x: RSI 58.3 outside [26,55]"
+    },
+    {
+      "ts": 1796577946254,
       "level": "info",
       "msg": "no qualifying setups this scan -- zero signals generated"
     }
